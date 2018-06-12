@@ -1,0 +1,8 @@
+Selenium IDE is an open-source record-playback tool for the web.  
+For general discussions about Selenium IDE, check out #selenium IRC channel or [Slack](https://seleniumhq.herokuapp.com/).  
+
+For the time being this wiki is more oriented to super users of the IDE (contributors and plugin developers), but any addition is more than welcome.  
+
+- [Getting Started with Plugins](Getting Started with Plugins)
+
+If you would like to report a bug please make sure to use [github issues](https://github.com/SeleniumHQ/selenium-ide/issues/new), check for duplicate issues before submitting. We also kindly accept [code contributions](https://github.com/facebook/hhvm/pulls).
