@@ -51,7 +51,7 @@ browser.runtime.onMessageExternal.addListener((message, sender, sendResponse) =>
 ```
 #### Async Requests
 Some requests have async nature to them, when we need to wait on a promise or when we execute a command that changes the DOM.  
-Selenium IDE will have to be notified to wait, it'll wait until `sendResponse` will be called, which might get it **stuck forever**, make sure in case of failures to return an [error]() to the IDE.  
+Selenium IDE will have to be notified to wait, it'll wait until `sendResponse` will be called, which might get it **stuck forever**, make sure in case of failures to return an [error](Error-Handling) to the IDE.  
 In order to have Selenium IDE wait, `return true` in the `onMessageExternal` event handler, and keep `sendResponse` around to return the final results with.
 ```js
 browser.runtime.onMessageExternal.addListener((message, sender, sendResponse) => {
