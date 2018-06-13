@@ -64,6 +64,9 @@ sendResponse({ error: "detailed error to show the user", status: "fatal" });
 ## Emitting a Command
 In order to run the test case using the [selenium-side-runner](https://www.npmjs.com/package/selenium-side-runner), commands also must provide JavaScript code fragments to execute it.  
 Failing to provide it will result in the user getting an error when trying to save the test case.  
+
+Before implementing the command's code emitting, getting a general concept with how emitting works is a good idea [[Code Emitting Concepts | Emitting Code]].  
+
 This article only concerns the command's test code, if your plugin needs to add setup and teardown code, check [[Emitting Setup and Teardown Code | Emitting Setup and Teardown Code]].  
 Selenium IDE will send a request to emit the commands you've registered in the manifest.
 ```js
