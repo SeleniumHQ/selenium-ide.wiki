@@ -28,7 +28,7 @@ Used to change the state of a command (e.g. passed, failed, etc...).
 ```
 - `commandId` - a command ID to a command that appears in the current running test case.
 - `state` - a valid command state: (`failed`, `fatal`, `passed`, `pending`, `undetermined`).
-- `message` - a message to show the user, note that not all command states support showing a message.
+- `message` - optional, a message to show the user, note that not all command states support showing a message.
 
 #### Returns
 Returns `true` if the command state was changed.
