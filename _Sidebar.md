@@ -1,6 +1,7 @@
 ### Introduction
 * [[Getting Started | Getting Started with Plugins]]
 * [[Extension ID | Selenium IDE Extension ID]]
+* [[Health Check | Plugin Health Checks]]
 ***
 
 ### Concepts
@@ -14,3 +15,11 @@
 * [[Adding a Locator | Adding a Locator]]
 * [[IDE Events | Selenium IDE Playback Events]]
 * [[Emitting Setup & Teardown | Emitting Setup and Teardown Code]]
+***
+
+### IDE Plugin API
+* [[System API | System API]]
+* [[Playback API | Playback API]]
+* [[Record API | Record API]]
+* [[Popup API | Popup API]]
+* [[Export API | Export API]]
