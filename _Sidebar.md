@@ -18,6 +18,7 @@
 ***
 
 ### IDE Plugin API
+* [[Introduction | Introduction to Plugins API]]
 * [[System API | System API]]
 * [[Playback API | Playback API]]
 * [[Record API | Record API]]
