@@ -49,3 +49,4 @@ export function stopPolling() {
   clearInterval(interval);
 }
 ```
+This way you can retry connecting to the IDE every second, and if the IDE window is closed, within a second you'll get a callback notifying you of that.
