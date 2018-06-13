@@ -1,7 +1,7 @@
 To add a command to Selenium IDE firstly make sure to declare it in the [[manifest | Getting Started with Plugins#the-manifest]].  
 After declaring the command Selenium IDE will expect you to respond to requests for it's execution and emission.  
 ## Executing a Command
-Once the playback reaches your command, you'll receive a [request](https://github.com/SeleniumHQ/selenium-ide/wiki/Sending-and-Receiving-Requests#requests-from-the-ide) to execute it.  
+Once the playback reaches your command, you'll receive a [[request | Sending and Receiving Requests#requests-from-the-ide]] to execute it.  
 ```js
 {
   action: "execute",
@@ -44,7 +44,7 @@ sendResponse(true);
 ```
 #### Undetermined
 If your command finished, but can't reliably determine wether it has passed or not.  
-To update the command state at a later stage use the [Playback API]().  
+To update the command state at a later stage use the [[Playback API | Playback API ]].  
 ```js
 sendResponse({ status: "undetermined" });
 ```
@@ -64,7 +64,7 @@ sendResponse({ error: "detailed error to show the user", status: "fatal" });
 ## Emitting a Command
 In order to run the test case using the [selenium-side-runner](https://www.npmjs.com/package/selenium-side-runner), commands also must provide JavaScript code fragments to execute it.  
 Failing to provide it will result in the user getting an error when trying to save the test case.  
-This article only concerns the command's test code, if your plugin needs to add setup and teardown code, check [Emitting Setup and Teardown Code]().  
+This article only concerns the command's test code, if your plugin needs to add setup and teardown code, check [[Emitting Setup and Teardown Code | Emitting Setup and Teardown Code]].  
 Selenium IDE will send a request to emit the commands you've registered in the manifest.
 ```js
 {
