@@ -70,7 +70,7 @@ Additional [Node.js](https://nodejs.org/en/) dependencies to download and use wh
 Dependencies are a dictionary of `key:value` like so `name:version`, where name is the published name on [npm](http://npmjs.com/) and version is a valid [semver](https://semver.org/) published to npm.
 
 ## Registering the Plugin
-To register the plugin with Selenium IDE, make sure the IDE window is open, and that you're using the correct [IDE ID](Selenium-IDE-Extension-ID).  
+To register the plugin with Selenium IDE, make sure the IDE window is open, and that you're using the correct [[IDE ID | Selenium IDE Extension ID]].  
 Send the following message:  
 ```js
 browser.runtime.sendMessage(process.env.SIDE_ID, {
