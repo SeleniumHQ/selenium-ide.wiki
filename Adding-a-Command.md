@@ -1,4 +1,4 @@
-To add a command to Selenium IDE firstly make sure to declare it in the [manifest](https://github.com/SeleniumHQ/selenium-ide/wiki/Getting-Started-with-Plugins#the-manifest).  
+To add a command to Selenium IDE firstly make sure to declare it in the [[manifest | Getting Started with Plugins#the-manifest]].  
 After declaring the command Selenium IDE will expect you to respond to requests for it's execution and emission.  
 ## Executing a Command
 Once the playback reaches your command, you'll receive a [request](https://github.com/SeleniumHQ/selenium-ide/wiki/Sending-and-Receiving-Requests#requests-from-the-ide) to execute it.  
