@@ -1,13 +1,13 @@
 System API is the most basic API Selenium IDE provides.  
 This API is not prefixed and can be called with `/`.  
 
-### `/health`
+### `GET /health`
 Used for plugin health checks, see [[health checking | Plugin Health Checks]].
 
-### `/register`
+### `POST /register`
 Used to register your plugin with Selenium IDE, this way the IDE knows of your existence, see [[registering the plugin | Getting Started with Plugins#registering-the-plugin]].
 
-### `/log`
+### `POST /log`
 Used for `system` logs, meaning when that the user can filter by system logs group.  
 Logs that explain plugin usage, or status should be logged here.  
 ```js
