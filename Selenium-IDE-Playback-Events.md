@@ -1,5 +1,5 @@
 Selenium IDE sends events throughout it's use to notify plugins of playback status or recording status.  
-An event [[request | Sending and Receiving Requests] is very similar to an action request.  
+An event [[request | Sending and Receiving Requests]] is very similar to an action request.  
 ### Event Request
 ```js
 {
