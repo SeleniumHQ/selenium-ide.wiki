@@ -19,6 +19,10 @@ You should keep polling Selenium IDE even after, since the user can close the ID
 ```js
 let interval;
 
+export function sendMessage(payload) {
+  return browser.runtime.sendMessage(SIDE_ID, payload);
+}
+
 export function startPolling(payload, cb) {
   interval = setInterval(() => {
     sendMessage({
