@@ -19,3 +19,48 @@ Some events are notification only, meaning Selenium IDE will not let you have a 
 Responding to events is just as any request, have a look at [[Receiving Requests | Sending and Receiving Requests#receiving-requests]].
 
 ## List of Events
+List of events emitted by Selenium IDE.
+### System Events
+#### projectLoaded
+Event that pops each time a user loads a new project file.  
+**Note:** Selenium IDE **will not** wait on this event.  
+##### Options
+- `projectName` - the loaded project's name
+
+### UI Events
+#### recordingStarted, recordingStopped
+Events that pop every time the user begins or finishes recording his actions.  
+**Note:** Selenium IDE **will not** wait on this event.  
+##### Options
+- `testName` - the test to which commands are recorded.
+
+### Playback Events
+#### playbackStarted, playbackStopped
+Events that pop when a test case begins or finishes executing.  
+**Note:** Selenium IDE **will** wait on these events.  
+##### Options
+- `runId` - unique identifier for this test run.
+- `testId` - unique identifier for this test case (persists between different runs).
+- `testName` - the running test's name.
+- `suiteName` - optional, the running suite's name (only defined if ran as part of a suite).
+- `projectName` - the current project's name.
+
+#### suitePlaybackStarted
+Event that pops when a test suite begins to execute.  
+**Note:** Selenium IDE **will** wait on this event.  
+##### Options
+- `runId` - unique identifier for this test run.
+- `suiteName` - the running suite's name.
+- `projectName` - the current project's name.
+
+#### suitePlaybackStopped
+Event that pops when a test suite finishes to execute.  
+**Note:** Selenium IDE **will not** wait on this event.  
+##### Options
+- `runId` - unique identifier for this test run.
+- `suiteName` - the running suite's name.
+- `projectName` - the current project's name.  
+
+Selenium IDE will not wait on the stop event, unlike the start event, this is to not make the user feel the IDE is frozen, you can still run your teardown code, as subsequent test runs will have a different `runId`.
+
+**Note:** suite events will pop in addition to the normal test case events.
