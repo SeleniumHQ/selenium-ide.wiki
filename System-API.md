@@ -20,3 +20,6 @@ Logs that explain plugin usage, or status should be logged here.
 ```
 - `type` - log type, `undefined` is an info log, while `error` will appear red, and `warn` will appear orange.
 - `message` - `string` message, any links will be automatically linkified.
+
+#### Returns
+Returns `true` if the log was added.
