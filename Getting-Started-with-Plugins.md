@@ -42,9 +42,9 @@ Plugins provide the IDE with a manifest that declares their changes and addition
       name: "new command",
       type: "locator",
       docs: {
-        description: "sample description",
-        target: { name: "new target", value: "new target description" },
-        value: { name: "new value", value: "new value description" }
+        description: "command description",
+        target: { name: "command target", value: "command target description" },
+        value: { name: "command value", value: "command value description" }
       }
     }
   ],
