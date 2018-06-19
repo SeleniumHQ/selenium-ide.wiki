@@ -46,6 +46,16 @@ Plugins provide the IDE with a manifest that declares their changes and addition
         target: { name: "command target", value: "command target description" },
         value: { name: "command value", value: "command value description" }
       }
+    },
+    {
+      id: "anotherCommand",
+      name: "another command",
+      type: "locator",
+      docs: {
+        description: "another command description",
+        target: "locator",
+        value: "pattern"
+      }
     }
   ],
   locators: [
@@ -61,15 +71,19 @@ Plugins provide the IDE with a manifest that declares their changes and addition
 #### General Information
 - `name` - required, the plugin name.
 - `version` - required, the plugin version.
+
 #### Commands
 A list of new commands to be added to the IDE, each command takes a few parameters:  
 - `id` - required, a camelCase unique identifier for the command.
 - `name` - required, a natural language name for the command, the user will see this.
 - `type` - optional, can be either `locator` or `region`, is used to enable the `find` and `select` buttons. (**NOTE:** `type` is still in beta, and may be changed in the future).
+- `docs` - optional, a collection of metadata for the command description, target, and value. Alternatively, you can use an existing command target or value (a.k.a. ArgTypes) by specifying its name as a string (rather than a sub-collection). See `ArgTypes` in [`Command.js`](https://github.com/SeleniumHQ/selenium-ide/blob/master/packages/selenium-ide/src/neo/models/Command.js) for a full list.
+
 #### Locators
 **NOTE: Locators are still Work-in-Progress, and will be added shortly**  
 A list of new locators to be added to the IDE, each locator simply takes `id`.
 - `id` - required, a unique identifier for the locator, will be shown to the user (e.g. `name`, `css`).
+
 #### Dependencies
 Additional [Node.js](https://nodejs.org/en/) dependencies to download and use when ran in command line using [selenium-side-runner](https://www.npmjs.com/package/selenium-side-runner).  
 Dependencies are a dictionary of `key:value` like so `name:version`, where name is the published name on [npm](http://npmjs.com/) and version is a valid [semver](https://semver.org/) published to npm.
