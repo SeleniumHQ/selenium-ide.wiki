@@ -1,5 +1,5 @@
 ### Introduction
-* [[Getting Started | Getting Started with Plugins]]
+* [[Getting Started w/ Plugins | Getting Started with Plugins]]
 * [[Extension ID | Selenium IDE Extension ID]]
 * [[Health Check | Plugin Health Checks]]
 ***
