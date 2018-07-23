@@ -41,12 +41,13 @@ Use the config emitting request to emit code to the top of the test file, used f
   entity: "config",
   project: {
     name: "project name"
+    tests: []
   }
 }
 ```
 - `action` - `emit`, indicating an action that requires code emitting.
 - `entity` - `config`, the entity to emit, config code is placed atop the test file.
-- `project` - data of the project exported (name only).
+- `project` - data of the project exported.
 
 #### Response
 ```js
@@ -61,12 +62,13 @@ Try to always use the suite emitting, it uses the built-in [jest methods](https:
   entity: "suite",
   suite: {
     name: "suite name"
+    tests: []
   }
 }
 ```
 - `action` - `emit`, indicating an action that requires code emitting.
 - `entity` - `suite`, the entity to emit, suite code can go before and after each test, or once before and after all tests.
-- `suite` - data of the suite exported (name only).
+- `suite` - data of the suite exported.
 
 #### Response
 ```js
