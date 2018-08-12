@@ -1,9 +1,9 @@
 ## 1. Preparing The Production Build
-`git tag -a semVerNumber`
-`git push --tags`
-`yarn build:ext:prod`
-Load build and run `smoke` seed manually
-Zip build directory (e.g., `selenium-ide.zip`)
+- `git tag -a semVerNumber`
+- `git push --tags`
+- `yarn build:ext:prod`
+- Load build and run `smoke` seed manually
+- Zip build directory (e.g., `selenium-ide.zip`)
 
 ## 2. GitHub
 
