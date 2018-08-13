@@ -1,9 +1,13 @@
 ## 1. Preparing The Production Build
-- `git tag -a semVerNumber`
-- `git push --tags`
-- `yarn build:ext:prod`
+- `yarn test`
+- `yarn build:ext`
 - Load build and run `smoke` seed manually
-- Zip build directory (e.g., `selenium-ide.zip`)
+- `yarn run lerna publish`
+- Open `packages/selenium-ide/src/manifest.json` check that `version` and `version_name` are correct.  
+If not, fix them and **amend** the commit (e.g. `git commit -a --amend`).
+- Push the commits and the tag.
+- `yarn build:ext:prod`
+- Zip build directory `packages/selenium-ide/build/` (e.g., `selenium-ide.zip`)
 
 ## 2. GitHub
 
