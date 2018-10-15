@@ -27,4 +27,3 @@ If not, fix them and **amend** the commit (e.g. `git commit -a --amend` and `git
 - Upload both the binary and the source zip files (checking the boxes for `Windows`, `Mac`, and `Linux`)
 - Click to edit the version
 - Bump the Firefox version to `56`
-- Remove the `Android` Firefox version
