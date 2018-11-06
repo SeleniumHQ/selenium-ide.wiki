@@ -37,6 +37,7 @@ Events that pop every time the user begins or finishes recording his actions.
 Events that pop when a command was recorded.  
 **Note:** Selenium IDE **will** wait on this event.  
 ##### Options
+- `tabId` - the tab id of the tab the command was recorded in.
 - `command` - the recorded command.
 - `target` - the recorded target.
 - `targets` - an optional list of all recorded targets along with their strategies.
