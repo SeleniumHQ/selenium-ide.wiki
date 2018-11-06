@@ -27,12 +27,20 @@ Event that pops each time a user loads a new project file.
 ##### Options
 - `projectName` - the loaded project's name
 
-### UI Events
+### Record Events
 #### recordingStarted, recordingStopped
 Events that pop every time the user begins or finishes recording his actions.  
 **Note:** Selenium IDE **will not** wait on this event.  
 ##### Options
 - `testName` - the test to which commands are recorded.
+#### commandRecorded
+Events that pop when a command was recorded.  
+**Note:** Selenium IDE **will** wait on this event.  
+##### Options
+- `command` - the recorded command.
+- `target` - the recorded target.
+- `targets` - an optional list of all recorded targets along with their strategies.
+- `value` - the recorded value.
 
 ### Playback Events
 #### playbackStarted, playbackStopped
