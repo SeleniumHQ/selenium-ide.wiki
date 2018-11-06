@@ -1,7 +1,7 @@
 ## 1. Preparing The Production Build
 - `yarn test`
-- `yarn build:ext`
-- Load build and run `smoke` seed manually
+- `env NODE_ENV=staging yarn build:ext`
+- `yarn test:ext`
 - `yarn run lerna publish`
 - Open `packages/selenium-ide/src/manifest.json` check that `version` and `version_name` are correct.  
 If not, fix them and **amend** the commit (e.g. `git commit -a --amend` and `git push origin master --force`).
