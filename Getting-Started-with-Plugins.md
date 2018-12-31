@@ -77,7 +77,7 @@ A list of new commands to be added to the IDE, each command takes a few paramete
 - `id` - required, a camelCase unique identifier for the command.
 - `name` - required, a natural language name for the command, the user will see this.
 - `type` - optional, can be either `locator` or `region`, is used to enable the `find` and `select` buttons. (**NOTE:** `type` is still in beta, and may be changed in the future).
-- `docs` - optional, a collection of metadata for the command description, target, and value. Alternatively, you can use an existing command target or value (a.k.a. ArgTypes) by specifying its name as a string (rather than a sub-collection). See `ArgTypes` in [`Command.js`](https://github.com/SeleniumHQ/selenium-ide/blob/master/packages/selenium-ide/src/neo/models/Command.js) for a full list.
+- `docs` - optional, a collection of metadata for the command description, target, and value. Alternatively, you can use an existing command target or value (a.k.a. ArgTypes) by specifying its name as a string (rather than a sub-collection). See `ArgTypes` in [`ArgTypes`](https://github.com/SeleniumHQ/selenium-ide/blob/master/packages/selenium-ide/src/neo/models/Command/ArgTypes.js) for a full list.
 
 #### Locators
 **NOTE: Locators are still Work-in-Progress, and will be added shortly**  
