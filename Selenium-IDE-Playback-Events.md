@@ -26,6 +26,7 @@ Event that pops each time a user loads a new project file.
 **Note:** Selenium IDE **will not** wait on this event.  
 ##### Options
 - `projectName` - the loaded project's name
+- `projectId` - the loaded project's id
 
 ### Record Events
 #### recordingStarted, recordingStopped
