@@ -5,7 +5,6 @@
 - `yarn run lerna publish`
 - Open `packages/selenium-ide/src/manifest.json` check that `version` and `version_name` are correct.  
 If not, fix them and **amend** the commit (e.g. `git commit -a --amend` and `git push origin master --force`).
-- (if updated) `npm publish` inside of `selianize` and `selenium-side-runner`
 - `yarn build:ext:prod`
 - Zip build directory `packages/selenium-ide/build/` (e.g., `selenium-ide.zip`)
 
