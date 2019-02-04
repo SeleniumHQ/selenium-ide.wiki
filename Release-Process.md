@@ -1,3 +1,9 @@
+## 0. Preamble
+- Update the Changelog.md
+- Go to [releases](https://github.com/SeleniumHQ/selenium-ide/releases) and click `Draft a new release`
+- Give the release an appropriate version number (e.g., `v#.#.#`) and fill out a description of what's new/fixed (e.g., use the changelog as a starting point)
+- Save the release (don't publish it yet!)
+
 ## 1. Preparing The Production Build
 - `yarn test`
 - `env NODE_ENV=staging yarn build:ext`
@@ -10,10 +16,9 @@ If not, fix them and **amend** the commit (e.g. `git commit -a --amend` and `git
 
 ## 2. GitHub
 
-- In GitHub, attach the binary to the release
+- In GitHub, attach the binary to the release (drafted in part `0` of this doc)
 - Choose the tag in the release document
-- Add/update release notes as needed
-- Publish release in GitHub
+- Publish the release
 
 ## 3. Chrome
 - Go to Chrome Store dashboard
