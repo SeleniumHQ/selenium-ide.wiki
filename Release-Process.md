@@ -5,6 +5,7 @@
 - Save the release (don't publish it yet!)
 
 ## 1. Preparing The Production Build
+- run `yarn` and `peru sync`
 - `yarn test`
 - `env NODE_ENV=staging yarn build:ext`
 - `yarn test:ext`
