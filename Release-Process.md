@@ -4,10 +4,7 @@
 - Commit your changes
 
 ### 2. Prepare The Production Build
-- run `yarn` and `peru sync`
-- `yarn test`
-- `env NODE_ENV=staging yarn build:ext`
-- `yarn test:ext`
+- `yarn release-prep`
 - `yarn run lerna publish`
 
 ### 3. Upload to the Chrome store
@@ -19,6 +16,6 @@
 ### 4. Upload to the Mozilla store
 - Go to the GitHub release page for the project
 - Download the source zip file
-- Upload both the binary (e.g., `selenium-ide.zip`) and the source zip file
-- Click to edit the version
+- Upload both the binary (e.g., `selenium-ide.zip`) and the source zip file (from [the release page on GitHub](https://github.com/SeleniumHQ/selenium-ide/releases/latest))
+- Click to edit the release
 - Set the Firefox version to `56` and Save
