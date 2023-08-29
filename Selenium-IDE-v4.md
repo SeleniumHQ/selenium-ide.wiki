@@ -11,7 +11,7 @@ It's a record and playback tool written on open source technologies with extensi
 ### How can I migrate from v3 to v4?
 
 We publish a package [here](https://www.npmjs.com/package/@seleniumhq/side-migrate) with a pretty short set of instructions.
-Also, it's on npm, you will need NodeJS in some version greater than 16.0. Sorry :(
+Also, it's on npm, you will need NodeJS in some version greater than 16.0.
 
 ### Why is v4 not a webextension anymore?
 
