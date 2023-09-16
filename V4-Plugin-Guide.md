@@ -1,4 +1,6 @@
-## Welcome to the v4 plugin guide! I've tried to optimize plugin authorship in v4 to be pain-free and frankly pretty sweet!
+## Welcome to the v4 plugin guide!
+
+I've tried to optimize plugin authorship in v4 to be pain-free and frankly pretty sweet!
 
 ### Overview
 
