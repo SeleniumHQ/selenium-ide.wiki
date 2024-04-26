@@ -15,7 +15,7 @@ https://github.com/SeleniumHQ/selenium-ide/blob/trunk/packages/side-example-suit
 
 ### Installation
 
-Plugins are hosted on npm, so installing them is as simple as putting your side project in a nodejs project with a package.json and such, and then just reference the plugins that way. Alternatively, the side project also takes relative and absolute filepaths if you'd like to do one of those instead.
+Plugins are hosted on npm, so installing them is as simple as putting your side project in a nodejs project with a package.json and such, and then listing those packages in the project config section. Alternatively, the side project also takes relative and absolute filepaths if you'd prefer one of those instead.
 
 ### Distribution
 
